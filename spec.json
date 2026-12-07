@@ -1,0 +1,7 @@
+{
+  "repo": "dahahe1/iron-lung",
+  "tagPrefix": "s",
+  "sources": [ { "github": "web-ports/iron-lung", "ref": "main" } ],
+  "pages": ["index.html"],
+  "home": ["^Build/[^/]+\\.(js|json)$"]
+}
